@@ -6,18 +6,8 @@
     "twitch": "zackrawrr",
     "youtube_channel_id": null,
     "added": "2026-11-20",
-    "last_top": "2026-12-06",
+    "last_top": "2026-12-07",
     "permission_note": "Auto-discovered 2026-11-20: ~93,160 hours watched in 24h, avg 46,580 viewers. No permission - review only."
-  },
-  {
-    "key": "twitch:ohnepixel",
-    "handle": "ohnepixel",
-    "display_name": "ohnePixel",
-    "twitch": "ohnepixel",
-    "youtube_channel_id": null,
-    "added": "2026-11-20",
-    "last_top": "2026-11-29",
-    "permission_note": "Auto-discovered 2026-11-20: ~89,124 hours watched in 24h, avg 44,562 viewers. No permission - review only."
   },
   {
     "key": "twitch:caseoh_",
@@ -36,7 +26,7 @@
     "twitch": "theburntpeanut",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-06",
+    "last_top": "2026-12-07",
     "permission_note": "Auto-discovered 2026-11-21: ~203,990 hours watched in 24h, avg 50,997 viewers. No permission - review only."
   },
   {
@@ -58,5 +48,15 @@
     "added": "2026-11-30",
     "last_top": "2026-11-30",
     "permission_note": "Auto-discovered 2026-11-30: ~465,692 hours watched in 24h, avg 116,423 viewers. No permission - review only."
+  },
+  {
+    "key": "twitch:typicalgamer",
+    "handle": "typicalgamer",
+    "display_name": "TypicalGamer",
+    "twitch": "typicalgamer",
+    "youtube_channel_id": null,
+    "added": "2026-12-07",
+    "last_top": "2026-12-07",
+    "permission_note": "Auto-discovered 2026-12-07: ~434,602 hours watched in 24h, avg 36,216 viewers. No permission - review only."
   }
 ]
