@@ -16,7 +16,7 @@
     "twitch": "caseoh_",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-06",
+    "last_top": "2026-12-08",
     "permission_note": "Auto-discovered 2026-11-21: ~334,082 hours watched in 24h, avg 55,680 viewers. No permission - review only."
   },
   {
@@ -40,16 +40,6 @@
     "permission_note": "Auto-discovered 2026-11-22: ~147,660 hours watched in 24h, avg 24,610 viewers. No permission - review only."
   },
   {
-    "key": "youtube:UC5o3iKdo8hk2Jdsn6zSwtRQ",
-    "handle": "quran__science",
-    "display_name": "Quran & Science",
-    "twitch": null,
-    "youtube_channel_id": "UC5o3iKdo8hk2Jdsn6zSwtRQ",
-    "added": "2026-11-30",
-    "last_top": "2026-11-30",
-    "permission_note": "Auto-discovered 2026-11-30: ~465,692 hours watched in 24h, avg 116,423 viewers. No permission - review only."
-  },
-  {
     "key": "twitch:typicalgamer",
     "handle": "typicalgamer",
     "display_name": "TypicalGamer",
@@ -58,5 +48,15 @@
     "added": "2026-12-07",
     "last_top": "2026-12-07",
     "permission_note": "Auto-discovered 2026-12-07: ~434,602 hours watched in 24h, avg 36,216 viewers. No permission - review only."
+  },
+  {
+    "key": "youtube:UCjozuND0dR5sNgNUKJaEcRg",
+    "handle": "ajay_khutail",
+    "display_name": "Ajay Khutail",
+    "twitch": null,
+    "youtube_channel_id": "UCjozuND0dR5sNgNUKJaEcRg",
+    "added": "2026-12-08",
+    "last_top": "2026-12-08",
+    "permission_note": "Auto-discovered 2026-12-08: ~48,032 hours watched in 24h, avg 12,008 viewers. No permission - review only."
   }
 ]
