@@ -16,7 +16,7 @@
     "twitch": "caseoh_",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-08",
+    "last_top": "2026-12-09",
     "permission_note": "Auto-discovered 2026-11-21: ~334,082 hours watched in 24h, avg 55,680 viewers. No permission - review only."
   },
   {
@@ -26,18 +26,8 @@
     "twitch": "theburntpeanut",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-07",
+    "last_top": "2026-12-09",
     "permission_note": "Auto-discovered 2026-11-21: ~203,990 hours watched in 24h, avg 50,997 viewers. No permission - review only."
-  },
-  {
-    "key": "twitch:hasanabi",
-    "handle": "hasanabi",
-    "display_name": "HasanAbi",
-    "twitch": "hasanabi",
-    "youtube_channel_id": null,
-    "added": "2026-11-22",
-    "last_top": "2026-12-01",
-    "permission_note": "Auto-discovered 2026-11-22: ~147,660 hours watched in 24h, avg 24,610 viewers. No permission - review only."
   },
   {
     "key": "twitch:typicalgamer",
@@ -58,5 +48,15 @@
     "added": "2026-12-08",
     "last_top": "2026-12-08",
     "permission_note": "Auto-discovered 2026-12-08: ~48,032 hours watched in 24h, avg 12,008 viewers. No permission - review only."
+  },
+  {
+    "key": "youtube:UCMNEVbszv8ZyvSXoTn3yhpQ",
+    "handle": "theburntpeanut2",
+    "display_name": "TheBurntPeanut",
+    "twitch": null,
+    "youtube_channel_id": "UCMNEVbszv8ZyvSXoTn3yhpQ",
+    "added": "2026-12-09",
+    "last_top": "2026-12-09",
+    "permission_note": "Auto-discovered 2026-12-09: ~414,768 hours watched in 24h, avg 103,692 viewers. No permission - review only."
   }
 ]
