@@ -18,12 +18,30 @@
     "game": ""
   },
   {
-    "creator": "theburntpeanut",
+    "creator": "typicalgamer",
     "platform": "twitch",
-    "vod_id": "2955993435",
-    "title": "[Drops] !MarvelRivals Season 11.5 huge update | w/ Nickmercs & Symphunny | #MarvelRivalsSeasonUpdate #Dracula #ad",
-    "url": "https://www.twitch.tv/videos/2955993435",
-    "duration_seconds": 21673,
-    "game": "ROB RUN"
+    "vod_id": "2956319509",
+    "title": "\ud83d\udd34 WINNING EASY with OVERPOWERED GUNS \ud83d\udd34",
+    "url": "https://www.twitch.tv/videos/2956319509",
+    "duration_seconds": 13383,
+    "game": "EXODUS"
+  },
+  {
+    "creator": "ajay_khutail",
+    "platform": "youtube",
+    "vod_id": "zZH-6ZkAit4",
+    "title": "chain together live with @ajaykhutail #shortslive #chaintogethergame",
+    "url": "https://www.youtube.com/watch?v=zZH-6ZkAit4",
+    "duration_seconds": 4515,
+    "game": ""
+  },
+  {
+    "creator": "theburntpeanut2",
+    "platform": "youtube",
+    "vod_id": "YCfmYLW3zoQ",
+    "title": "\ud83d\udd34LIVE | NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | #BUNGULATE",
+    "url": "https://www.youtube.com/watch?v=YCfmYLW3zoQ",
+    "duration_seconds": 35933,
+    "game": ""
   }
 ]
