@@ -30,16 +30,6 @@
     "permission_note": "Auto-discovered 2026-11-21: ~203,990 hours watched in 24h, avg 50,997 viewers. No permission - review only."
   },
   {
-    "key": "twitch:typicalgamer",
-    "handle": "typicalgamer",
-    "display_name": "TypicalGamer",
-    "twitch": "typicalgamer",
-    "youtube_channel_id": null,
-    "added": "2026-12-07",
-    "last_top": "2026-12-07",
-    "permission_note": "Auto-discovered 2026-12-07: ~434,602 hours watched in 24h, avg 36,216 viewers. No permission - review only."
-  },
-  {
     "key": "youtube:UCjozuND0dR5sNgNUKJaEcRg",
     "handle": "ajay_khutail",
     "display_name": "Ajay Khutail",
@@ -58,5 +48,15 @@
     "added": "2026-12-09",
     "last_top": "2026-12-14",
     "permission_note": "Auto-discovered 2026-12-09: ~414,768 hours watched in 24h, avg 103,692 viewers. No permission - review only."
+  },
+  {
+    "key": "youtube:UCbItyvYa6cqvqtwlU2E9-wA",
+    "handle": "stevethegamer55",
+    "display_name": "SteveTheGamer55",
+    "twitch": null,
+    "youtube_channel_id": "UCbItyvYa6cqvqtwlU2E9-wA",
+    "added": "2026-12-15",
+    "last_top": "2026-12-15",
+    "permission_note": "Auto-discovered 2026-12-15: ~124,636 hours watched in 24h, avg 31,159 viewers. No permission - review only."
   }
 ]
