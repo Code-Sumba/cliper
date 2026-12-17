@@ -1,14 +1,5 @@
 [
   {
-    "creator": "ishowspeed",
-    "platform": "youtube",
-    "vod_id": "xTBW50s9SxM",
-    "title": "irl stream in China \ud83c\udde8\ud83c\uddf3 CHONGQING CYBER CITY (English Subtitles)",
-    "url": "https://www.youtube.com/watch?v=xTBW50s9SxM",
-    "duration_seconds": 21656,
-    "game": ""
-  },
-  {
     "creator": "shreeman_legend_live",
     "platform": "youtube",
     "vod_id": "Ebv6eqtepJM",
@@ -18,30 +9,12 @@
     "game": ""
   },
   {
-    "creator": "caseoh_",
-    "platform": "twitch",
-    "vod_id": "2960941087",
-    "title": "\ud83d\udfe8LOSING MY MIND\ud83d\udfe8",
-    "url": "https://www.twitch.tv/videos/2960941087",
-    "duration_seconds": 14763,
-    "game": "Shift at Midnight"
-  },
-  {
     "creator": "theburntpeanut2",
     "platform": "youtube",
     "vod_id": "iCNepqUaRlo",
     "title": "\ud83d\udd34LIVE | ABIOTIC FACTOR | FIRST TIME PLAYING | Winnie x HutchMF | WACKADOODLE WEDNESDAY | #BUNGULATE",
     "url": "https://www.youtube.com/watch?v=iCNepqUaRlo",
     "duration_seconds": 26944,
-    "game": ""
-  },
-  {
-    "creator": "stevethegamer55",
-    "platform": "youtube",
-    "vod_id": "HCoJPFE9e7Y",
-    "title": "\ud83d\udd34 GTA 6 LIVE | Chat Picks the First Stop | Let\u2019s Go to Work Day 15 | PS5 Pro 60 FPS Frame Gen",
-    "url": "https://www.youtube.com/watch?v=HCoJPFE9e7Y",
-    "duration_seconds": 36391,
     "game": ""
   }
 ]
