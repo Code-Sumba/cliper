@@ -1,11 +1,20 @@
 [
   {
-    "creator": "theburntpeanut2",
+    "creator": "stevethegamer55",
     "platform": "youtube",
-    "vod_id": "iCNepqUaRlo",
-    "title": "\ud83d\udd34LIVE | ABIOTIC FACTOR | FIRST TIME PLAYING | Winnie x HutchMF | WACKADOODLE WEDNESDAY | #BUNGULATE",
-    "url": "https://www.youtube.com/watch?v=iCNepqUaRlo",
-    "duration_seconds": 26944,
+    "vod_id": "iATJsVbqsFs",
+    "title": "\ud83d\udd34 GTA 6 LIVE | Busy Day in Vice City | Let\u2019s Go to Work Day 16 | PS5 Pro 60 FPS Frame Gen",
+    "url": "https://www.youtube.com/watch?v=iATJsVbqsFs",
+    "duration_seconds": 34668,
     "game": ""
+  },
+  {
+    "creator": "caedrel",
+    "platform": "twitch",
+    "vod_id": "2961124221",
+    "title": "\ud83d\udd34HEY CAEDREL WHAT DID YOU WIN YOUR PRO CAREER? NOTHING  \u2705\ud83d\udd34",
+    "url": "https://www.twitch.tv/videos/2961124221",
+    "duration_seconds": 10151,
+    "game": "League of Legends"
   }
 ]
