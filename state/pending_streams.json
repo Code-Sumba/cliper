@@ -9,15 +9,6 @@
     "game": ""
   },
   {
-    "creator": "caseoh_",
-    "platform": "twitch",
-    "vod_id": "2961812377",
-    "title": "\ud83d\udfe8LOSING MY MIND\ud83d\udfe8",
-    "url": "https://www.twitch.tv/videos/2961812377",
-    "duration_seconds": 14673,
-    "game": "Shift at Midnight"
-  },
-  {
     "creator": "theburntpeanut2",
     "platform": "youtube",
     "vod_id": "ZNvD-7LDyg8",
@@ -34,14 +25,5 @@
     "url": "https://www.youtube.com/watch?v=5xSoufJEWwQ",
     "duration_seconds": 35499,
     "game": ""
-  },
-  {
-    "creator": "caedrel",
-    "platform": "twitch",
-    "vod_id": "2961991314",
-    "title": "\ud83d\udd34FOCUS UP\u2705 CLIMB ON\u2705 FLAME ON\u2705 TIME IS TICKING\u2705PUSHING40\u2705LOST TO A GOLD PLAYER\u2705 THAT WONT STOP ME\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21 I WILL PROVE THEM WRONG \u2705 \u2705\ud83d\udd34",
-    "url": "https://www.twitch.tv/videos/2961991314",
-    "duration_seconds": 9620,
-    "game": "League of Legends"
   }
 ]
