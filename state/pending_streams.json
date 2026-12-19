@@ -9,12 +9,21 @@
     "game": ""
   },
   {
-    "creator": "theburntpeanut",
+    "creator": "caseoh_",
     "platform": "twitch",
-    "vod_id": "2962431308",
-    "title": "iiTzTimmy's $75K MARVEL RIVALS TOURNAMENT | TEAM CAPTAIN PEANUT | #BUNGULATE",
-    "url": "https://www.twitch.tv/videos/2962431308",
-    "duration_seconds": 29109,
-    "game": "Goose Goose Duck"
+    "vod_id": "2962715366",
+    "title": "\ud83d\udfe8LOSING MY MIND\ud83d\udfe8",
+    "url": "https://www.twitch.tv/videos/2962715366",
+    "duration_seconds": 14917,
+    "game": "Just Chatting"
+  },
+  {
+    "creator": "theburntpeanut2",
+    "platform": "youtube",
+    "vod_id": "gvCqhnb3nMk",
+    "title": "\ud83d\udd34LIVE | MECCHA CHAMELEON | FRIDAY PARTY GAMES | #BUNGULATE",
+    "url": "https://www.youtube.com/watch?v=gvCqhnb3nMk",
+    "duration_seconds": 36651,
+    "game": ""
   }
 ]
