@@ -1,11 +1,20 @@
 [
   {
-    "creator": "theburntpeanut",
+    "creator": "caseoh_",
     "platform": "twitch",
-    "vod_id": "2966306617",
-    "title": "TESTICULAR-TASTIC PARTY GAMES | We're All In | John x Kona x Panda x Winnie x Pheetus x Drac x Delirious | #BUNGULATE",
-    "url": "https://www.twitch.tv/videos/2966306617",
-    "duration_seconds": 7826,
-    "game": "WE'RE ALL IN!"
+    "vod_id": "2966444449",
+    "title": "\ud83d\udfe8LOSING MY MIND\ud83d\udfe8",
+    "url": "https://www.twitch.tv/videos/2966444449",
+    "duration_seconds": 14648,
+    "game": "Just Chatting"
+  },
+  {
+    "creator": "theburntpeanut2",
+    "platform": "youtube",
+    "vod_id": "ZxTSQMxZw88",
+    "title": "\ud83d\udd34LIVE | TESTICULAR-TASTIC PARTY GAMES | GOOSE GOOSE DUCK | Delirious x John x Winnie | #BUNGULATE",
+    "url": "https://www.youtube.com/watch?v=ZxTSQMxZw88",
+    "duration_seconds": 26030,
+    "game": ""
   }
 ]
