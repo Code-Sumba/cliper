@@ -26,7 +26,7 @@
     "twitch": "theburntpeanut",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-26",
+    "last_top": "2026-12-27",
     "permission_note": "Auto-discovered 2026-11-21: ~203,990 hours watched in 24h, avg 50,997 viewers. No permission - review only."
   },
   {
@@ -36,18 +36,8 @@
     "twitch": null,
     "youtube_channel_id": "UCMNEVbszv8ZyvSXoTn3yhpQ",
     "added": "2026-12-09",
-    "last_top": "2026-12-21",
+    "last_top": "2026-12-27",
     "permission_note": "Auto-discovered 2026-12-09: ~414,768 hours watched in 24h, avg 103,692 viewers. No permission - review only."
-  },
-  {
-    "key": "youtube:UCbItyvYa6cqvqtwlU2E9-wA",
-    "handle": "stevethegamer55",
-    "display_name": "SteveTheGamer55",
-    "twitch": null,
-    "youtube_channel_id": "UCbItyvYa6cqvqtwlU2E9-wA",
-    "added": "2026-12-15",
-    "last_top": "2026-12-19",
-    "permission_note": "Auto-discovered 2026-12-15: ~124,636 hours watched in 24h, avg 31,159 viewers. No permission - review only."
   },
   {
     "key": "twitch:caedrel",
@@ -58,5 +48,15 @@
     "added": "2026-12-16",
     "last_top": "2026-12-24",
     "permission_note": "Auto-discovered 2026-12-16: ~101,298 hours watched in 24h, avg 12,662 viewers. No permission - review only."
+  },
+  {
+    "key": "twitch:xqc",
+    "handle": "xqc",
+    "display_name": "xQc",
+    "twitch": "xqc",
+    "youtube_channel_id": null,
+    "added": "2026-12-27",
+    "last_top": "2026-12-27",
+    "permission_note": "Auto-discovered 2026-12-27: ~138,208 hours watched in 24h, avg 34,552 viewers. No permission - review only."
   }
 ]
