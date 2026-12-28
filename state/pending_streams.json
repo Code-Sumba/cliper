@@ -5,7 +5,7 @@
     "vod_id": "2970469123",
     "title": "[DROPS ON] IM BACK--ALL NEWS+VIBECODING +FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247",
     "url": "https://www.twitch.tv/videos/2970469123",
-    "duration_seconds": 17717,
+    "duration_seconds": 25217,
     "game": "Just Chatting"
   },
   {
@@ -14,8 +14,17 @@
     "vod_id": "2970686559",
     "title": "[DROPS] NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
     "url": "https://www.twitch.tv/videos/2970686559",
-    "duration_seconds": 2830,
+    "duration_seconds": 12060,
     "game": "Escape from Tarkov"
+  },
+  {
+    "creator": "theburntpeanut2",
+    "platform": "youtube",
+    "vod_id": "EQzT64rybAw",
+    "title": "\ud83d\udd34LIVE | NEW Tarkov Season | HUTCH X CLOAKZY | 3 HOUR BONUS BANGER SUNDAY STREAM | #BUNGULATE",
+    "url": "https://www.youtube.com/watch?v=EQzT64rybAw",
+    "duration_seconds": 12069,
+    "game": ""
   },
   {
     "creator": "xqc",
@@ -23,7 +32,7 @@
     "vod_id": "2970555268",
     "title": "\ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATCH THE EVOLUTION\ud83d\udc7eFROM IDEA TO REALITY\ud83d\udc7eNO SLEEP\ud83d\udc7e",
     "url": "https://www.twitch.tv/videos/2970555268",
-    "duration_seconds": 12184,
+    "duration_seconds": 35823,
     "game": "Just Chatting"
   }
 ]
