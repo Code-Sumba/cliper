@@ -9,6 +9,15 @@
     "game": ""
   },
   {
+    "creator": "caseoh_",
+    "platform": "twitch",
+    "vod_id": "2972785726",
+    "title": "\ud83d\udfe8LOSING MY MIND\ud83d\udfe8",
+    "url": "https://www.twitch.tv/videos/2972785726",
+    "duration_seconds": 14791,
+    "game": "Just Chatting"
+  },
+  {
     "creator": "theburntpeanut2",
     "platform": "youtube",
     "vod_id": "58N3KkWBhjQ",
@@ -16,14 +25,5 @@
     "url": "https://www.youtube.com/watch?v=58N3KkWBhjQ",
     "duration_seconds": 16123,
     "game": ""
-  },
-  {
-    "creator": "xqc",
-    "platform": "twitch",
-    "vod_id": "2972581237",
-    "title": "\ud83e\uddbeLIVE\ud83e\uddbeCLICK\ud83e\uddbeQUICK\ud83e\uddbeDRAMA\ud83e\uddbeNEWS\ud83e\uddbeVIDEOS\ud83e\uddbeLOCK IN\ud83e\uddbeQUICKLYYY\ud83e\uddbeALERT\ud83e\uddbeBEST VIBE DEV 20202020202026\ud83e\uddbeFAST\ud83e\uddbe",
-    "url": "https://www.twitch.tv/videos/2972581237",
-    "duration_seconds": 21202,
-    "game": "Just Chatting"
   }
 ]
