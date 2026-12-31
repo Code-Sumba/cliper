@@ -9,30 +9,12 @@
     "game": "Just Chatting"
   },
   {
-    "creator": "theburntpeanut",
-    "platform": "twitch",
-    "vod_id": "2973550247",
-    "title": "[NEW DROPS] [FREE + 5 Sub Loading Screen] WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
-    "url": "https://www.twitch.tv/videos/2973550247",
-    "duration_seconds": 32500,
-    "game": "Escape from Tarkov"
-  },
-  {
     "creator": "theburntpeanut2",
     "platform": "youtube",
     "vod_id": "KfYjb4PwxHQ",
     "title": "\ud83d\udd34LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE",
     "url": "https://www.youtube.com/watch?v=KfYjb4PwxHQ",
-    "duration_seconds": 32508,
+    "duration_seconds": 32503,
     "game": ""
-  },
-  {
-    "creator": "caedrel",
-    "platform": "twitch",
-    "vod_id": "2973002131",
-    "title": "\ud83d\udd34ALL OR NOTHING  - 2.1K LP START - JUNGLE ONL;YYYYYYYYYYYYYYYYYYYYYYYY 45S DELAY \u2705\u2705\u2705\u2705 \ud83d\udd34",
-    "url": "https://www.twitch.tv/videos/2973002131",
-    "duration_seconds": 34460,
-    "game": "League of Legends"
   }
 ]
