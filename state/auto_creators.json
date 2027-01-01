@@ -6,7 +6,7 @@
     "twitch": "zackrawrr",
     "youtube_channel_id": null,
     "added": "2026-11-20",
-    "last_top": "2026-12-31",
+    "last_top": "2027-01-01",
     "permission_note": "Auto-discovered 2026-11-20: ~93,160 hours watched in 24h, avg 46,580 viewers. No permission - review only."
   },
   {
@@ -26,7 +26,7 @@
     "twitch": "theburntpeanut",
     "youtube_channel_id": null,
     "added": "2026-11-21",
-    "last_top": "2026-12-31",
+    "last_top": "2027-01-01",
     "permission_note": "Auto-discovered 2026-11-21: ~203,990 hours watched in 24h, avg 50,997 viewers. No permission - review only."
   },
   {
@@ -40,23 +40,23 @@
     "permission_note": "Auto-discovered 2026-12-09: ~414,768 hours watched in 24h, avg 103,692 viewers. No permission - review only."
   },
   {
-    "key": "twitch:caedrel",
-    "handle": "caedrel",
-    "display_name": "Caedrel",
-    "twitch": "caedrel",
-    "youtube_channel_id": null,
-    "added": "2026-12-16",
-    "last_top": "2026-12-24",
-    "permission_note": "Auto-discovered 2026-12-16: ~101,298 hours watched in 24h, avg 12,662 viewers. No permission - review only."
-  },
-  {
     "key": "twitch:xqc",
     "handle": "xqc",
     "display_name": "xQc",
     "twitch": "xqc",
     "youtube_channel_id": null,
     "added": "2026-12-27",
-    "last_top": "2026-12-31",
+    "last_top": "2027-01-01",
     "permission_note": "Auto-discovered 2026-12-27: ~138,208 hours watched in 24h, avg 34,552 viewers. No permission - review only."
+  },
+  {
+    "key": "twitch:stableronaldo",
+    "handle": "stableronaldo",
+    "display_name": "stableronaldo",
+    "twitch": "stableronaldo",
+    "youtube_channel_id": null,
+    "added": "2027-01-01",
+    "last_top": "2027-01-01",
+    "permission_note": "Auto-discovered 2027-01-01: ~384,096 hours watched in 24h, avg 21,338 viewers. No permission - review only."
   }
 ]
